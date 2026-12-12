@@ -11,20 +11,20 @@ authors = "ENC_Euphony"
 description = '''
 Makes night vision fade out instead of flicker.
 '''
-logoFile = "icon.png"
+iconFile = "icon.png"
 displayURL = "https://modrinth.com/mod/hsgpnGxS"
 
 [[dependencies.fading_night_vision]]
 modId = "neoforge"
 type = "required"
-versionRange = "[26.3,26.4)"
+versionRange = "[26.4-beta,)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.fading_night_vision]]
 modId = "minecraft"
 type = "required"
-versionRange = "[26.3,26.4)"
+versionRange = "[26.4,27)"
 ordering = "NONE"
 side = "BOTH"
 

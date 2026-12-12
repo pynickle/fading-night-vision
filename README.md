@@ -11,7 +11,7 @@ The server does not need this mod.
 
 | Minecraft | Java | Loaders |
 | --- | --- | --- |
-| `26.3` | Java 25 | Fabric, NeoForge |
+| `26.4` | Java 25 | Fabric, NeoForge |
 
 ## Configuration
 
