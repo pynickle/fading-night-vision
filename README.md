@@ -1,9 +1,20 @@
 # Fading Night Vision
 
-Standalone split of Better Client's fading night vision feature for Minecraft 26.1+.
+[![CurseForge](https://img.shields.io/badge/CurseForge-f16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/mc-mods/fading-night-vision-renewed)
+[![Modrinth](https://img.shields.io/badge/Modrinth-1bd96a?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/mod/hsgpnGxS)
 
-## Features
+**Fading Night Vision** is a client-side mod for **Fabric** and **NeoForge**. Night vision fades out instead of flickering when the effect is about to end.
 
-- Replaces vanilla night vision flicker with a smooth fade-out
-- Keeps the original fade duration setting
-- Supports Fabric and NeoForge
+The server does not need this mod.
+
+## Supported versions
+
+| Minecraft | Java | Loaders |
+| --- | --- | --- |
+| `26.3` | Java 25 | Fabric, NeoForge |
+
+## Configuration
+
+The fade lasts 3 seconds by default. Install **[Yet Another Config Lib (YACL)](https://modrinth.com/mod/yacl)** to change it in game. The value is also stored in `config/fading_night_vision/client.json`.
+
+On Fabric, install **Mod Menu** (or **Catalogue** and **Menulogue**) with YACL to open the screen from the mods list.

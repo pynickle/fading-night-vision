@@ -8,11 +8,13 @@
     "ENC_Euphony"
   ],
   "contact": {
-    "homepage": ""
+    "homepage": "https://modrinth.com/mod/hsgpnGxS",
+    "sources": "https://github.com/pynickle/fading-night-vision",
+    "issues": "https://github.com/pynickle/fading-night-vision/issues"
   },
   "license": "MIT",
   "icon": "assets/fading_night_vision/icon.png",
-  "environment": "*",
+  "environment": "client",
   "entrypoints": {
     "main": [
       "com.euphony.fading_night_vision.fabric.FadingNightVisionFabric"
@@ -28,13 +30,9 @@
     "fading_night_vision.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=0.18",
-    "minecraft": "~26.1",
-    "java": ">=21",
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
     "fabric-api": "*"
-  },
-  "suggests": {
-    "yet_another_config_lib_v3": ">=3.9",
-    "modmenu": "*"
   }
 }

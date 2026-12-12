@@ -12,15 +12,18 @@ import static com.euphony.fading_night_vision.FadingNightVision.config;
 
 @Mixin(GameRenderer.class)
 public abstract class GameRendererMixin {
-    @ModifyReturnValue(method = "getNightVisionScale", at = @At("RETURN"))
-    private static float fading_night_vision$getNightVisionScaleModify(float original, LivingEntity camera, float a) {
+    @ModifyReturnValue(method = "nightVisionScale", at = @At("RETURN"))
+    private static float fading_night_vision$nightVisionScale(float original, LivingEntity camera, float partialTick) {
         int fadingOutTicks = (int) (config.fadingOutDuration * 20);
-        MobEffectInstance mobEffectInstance = camera.getEffect(MobEffects.NIGHT_VISION);
-        if (mobEffectInstance != null) {
-            return !mobEffectInstance.endsWithin(fadingOutTicks)
-                    ? 1.0F
-                    : (1f / fadingOutTicks * (mobEffectInstance.getDuration() - a));
+        if (fadingOutTicks <= 0) {
+            return original;
         }
-        return 1.0F;
+        MobEffectInstance effect = camera.getEffect(MobEffects.NIGHT_VISION);
+        if (effect == null) {
+            return original;
+        }
+        return !effect.endsWithin(fadingOutTicks)
+                ? 1.0F
+                : Math.clamp((effect.getDuration() - partialTick) / fadingOutTicks, 0.0F, 1.0F);
     }
 }

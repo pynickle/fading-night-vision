@@ -29,7 +29,7 @@ dependencies {
 
     api "net.fabricmc.fabric-api:fabric-api:${rootProject.fabric_api_version}"
 
-    implementation "dev.isxander:yet-another-config-lib:${yacl_version}+26.1-fabric"
+    implementation "dev.isxander:yet-another-config-lib:${yacl_version}+26.3-fabric"
 
     implementation "com.terraformersmc:modmenu:${rootProject.modmenu_version}"
 

@@ -1,7 +1,7 @@
 modLoader = "javafml"
 loaderVersion = "[2,)"
-#issueTrackerURL = ""
 license = "MIT"
+issueTrackerURL = "https://github.com/pynickle/fading-night-vision/issues"
 
 [[mods]]
 modId = "fading_night_vision"
@@ -12,25 +12,24 @@ description = '''
 Makes night vision fade out instead of flicker.
 '''
 logoFile = "icon.png"
+displayURL = "https://modrinth.com/mod/hsgpnGxS"
 
 [[dependencies.fading_night_vision]]
 modId = "neoforge"
 type = "required"
-versionRange = "[26.1,)"
+versionRange = "[26.3,26.4)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.fading_night_vision]]
 modId = "minecraft"
 type = "required"
-versionRange = "[26.1,)"
+versionRange = "[26.3,26.4)"
 ordering = "NONE"
 side = "BOTH"
 
-
 [[dependencies.fading_night_vision]]
 modId = "yet_another_config_lib_v3"
-mandatory = true
 type = "optional"
 versionRange = "[3.9,)"
 ordering = "NONE"

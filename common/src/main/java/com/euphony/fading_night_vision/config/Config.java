@@ -10,6 +10,7 @@ import net.minecraft.client.gui.screens.ConfirmScreen;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
 
+import java.net.URI;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.Collections;
@@ -69,9 +70,9 @@ public class Config {
         return new ConfirmScreen(
                 clicked -> {
                     if (clicked) {
-                        ConfirmLinkScreen.confirmLinkNow(parent, link);
+                        ConfirmLinkScreen.confirmLinkNow(parent, URI.create(link));
                     } else {
-                        mc.setScreen(parent);
+                        mc.gui.setScreen(parent);
                     }
                 },
                 Component.translatable("text.fading_night_vision.help.missing"),

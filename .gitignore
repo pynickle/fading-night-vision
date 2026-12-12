@@ -21,6 +21,11 @@ hs_err_pid*
 run
 
 .agents/
+.claude/
+.codex/
+.grok/
+opencode.jsonc
+.mcp.json
 
 skills-lock.json
 
