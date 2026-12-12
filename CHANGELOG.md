@@ -1,3 +1,13 @@
+## [3.0.0](https://github.com/pynickle/fading-night-vision/compare/v2.0.0...v3.0.0) (2026-12-12)
+
+### ⚠ BREAKING CHANGES
+
+* port to 26.4
+
+### ✨ Features
+
+* port to 26.4 ([336abf2](https://github.com/pynickle/fading-night-vision/commit/336abf207b9c10f8a278842091af8adb9b37f7fd))
+
 ## [2.0.0](https://github.com/pynickle/fading-night-vision/compare/v1.0.1...v2.0.0) (2026-12-12)
 
 ### ⚠ BREAKING CHANGES
